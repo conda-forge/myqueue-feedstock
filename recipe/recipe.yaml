@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 26.3.0
+  version: "26.8.1"
 
 package:
   name: myqueue
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/myqueue/myqueue-${{ version }}.tar.gz
-  sha256: 8a0016bbc570f262f5324eaa534e0137816da347087fc52b1354d2e3f7b27f3c
+  sha256: 7fd17518be0d36c1bbb81eaf703445f8a4c5e9792f338028bf5cdd432a4986fe
 
 build:
   number: 0
